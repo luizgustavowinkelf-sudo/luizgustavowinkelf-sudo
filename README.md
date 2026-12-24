@@ -1,3 +1,5 @@
+![Banner](banner.svg)
+
 # Luiz Gustavo Winkel Franz
 
 Crio sites para empresas locais da região de Pelotas/RS — páginas rápidas, com identidade própria e agendamento direto pelo WhatsApp do negócio.
@@ -20,3 +22,6 @@ Estudando Python e me preparando para Engenharia de Computação.
 ## Contato
 
 - Instagram: [@wf.luiz](https://instagram.com/wf.luiz)
+
+
+![Cobrinha das contribuições](snake.svg)
